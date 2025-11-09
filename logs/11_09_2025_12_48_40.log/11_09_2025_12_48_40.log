@@ -1,0 +1,22 @@
+[ 2025-11-09 12:48:44,935 ] 21 root - INFO - Training pipeline started.
+[ 2025-11-09 12:48:44,935 ] 24 root - INFO - Running Data Ingestion...
+[ 2025-11-09 12:48:44,935 ] 33 root - INFO - Initiating the data ingestion
+[ 2025-11-09 12:48:44,943 ] 38 root - INFO - Data is read as a dataframe
+[ 2025-11-09 12:48:44,943 ] 41 root - INFO - Create artifacts directory and save the raw data
+[ 2025-11-09 12:48:44,946 ] 48 root - INFO - Train test split initiated
+[ 2025-11-09 12:48:44,946 ] 51 root - INFO - Saving train test split inside artifacts directory
+[ 2025-11-09 12:48:44,960 ] 57 root - INFO - Ingestion is complete
+[ 2025-11-09 12:48:44,960 ] 28 root - INFO - Data ingested. Train data at: artifacts\train.csv, Test data at: artifacts\test.csv
+[ 2025-11-09 12:48:44,960 ] 31 root - INFO - Running Data Transformation...
+[ 2025-11-09 12:48:45,017 ] 65 root - INFO - Numeric and categorical pipelines created
+[ 2025-11-09 12:48:45,017 ] 74 root - INFO - Preprocessor created successfully
+[ 2025-11-09 12:48:45,017 ] 96 root - INFO - Preprocessor is loaded
+[ 2025-11-09 12:48:45,052 ] 111 root - INFO - Data has been transformed
+[ 2025-11-09 12:48:45,052 ] 112 root - INFO - Saving preprocessor object
+[ 2025-11-09 12:48:45,060 ] 36 root - INFO - Data transformed. Preprocessor saved at: artifacts\preprocessor.pkl
+[ 2025-11-09 12:48:45,060 ] 39 root - INFO - Running Model Training...
+[ 2025-11-09 12:48:45,060 ] 34 root - INFO - Splitting data into X and Y
+[ 2025-11-09 12:48:45,060 ] 54 root - INFO - all models initialized
+[ 2025-11-09 12:50:42,317 ] 106 root - INFO - Best model is found. Saving...
+[ 2025-11-09 12:50:42,317 ] 108 root - INFO - Model saved!
+[ 2025-11-09 12:50:42,317 ] 47 root - INFO - Training pipeline completed successfully.

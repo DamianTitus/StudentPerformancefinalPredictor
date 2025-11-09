@@ -1,0 +1,11 @@
+[ 2025-10-10 10:36:11,705 ] 97 werkzeug - WARNING -  * Debugger is active!
+[ 2025-10-10 10:36:11,710 ] 97 werkzeug - INFO -  * Debugger PIN: 131-573-569
+[ 2025-10-10 10:36:11,864 ] 97 werkzeug - INFO - 127.0.0.1 - - [10/Oct/2025 10:36:11] "[35m[1mPOST /predict HTTP/1.1[0m" 500 -
+[ 2025-10-10 10:36:12,091 ] 97 werkzeug - INFO - 127.0.0.1 - - [10/Oct/2025 10:36:12] "[36mGET /predict?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+[ 2025-10-10 10:36:12,093 ] 97 werkzeug - INFO - 127.0.0.1 - - [10/Oct/2025 10:36:12] "[36mGET /predict?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+[ 2025-10-10 10:36:12,122 ] 97 werkzeug - INFO - 127.0.0.1 - - [10/Oct/2025 10:36:12] "GET /predict?__debugger__=yes&cmd=resource&f=console.png&s=tPDgZMCs3jK213G8o6My HTTP/1.1" 200 -
+[ 2025-10-10 10:36:14,558 ] 97 werkzeug - INFO - 127.0.0.1 - - [10/Oct/2025 10:36:14] "GET / HTTP/1.1" 200 -
+[ 2025-10-10 10:36:26,845 ] 97 werkzeug - INFO - 127.0.0.1 - - [10/Oct/2025 10:36:26] "[35m[1mPOST /predict HTTP/1.1[0m" 500 -
+[ 2025-10-10 10:36:26,938 ] 97 werkzeug - INFO - 127.0.0.1 - - [10/Oct/2025 10:36:26] "[36mGET /predict?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+[ 2025-10-10 10:36:26,942 ] 97 werkzeug - INFO - 127.0.0.1 - - [10/Oct/2025 10:36:26] "[36mGET /predict?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+[ 2025-10-10 10:36:26,963 ] 97 werkzeug - INFO - 127.0.0.1 - - [10/Oct/2025 10:36:26] "[36mGET /predict?__debugger__=yes&cmd=resource&f=console.png&s=tPDgZMCs3jK213G8o6My HTTP/1.1[0m" 304 -

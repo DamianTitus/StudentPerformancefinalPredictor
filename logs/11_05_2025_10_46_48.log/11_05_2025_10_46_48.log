@@ -1,0 +1,5 @@
+[ 2025-11-05 10:46:53,562 ] 97 werkzeug - WARNING -  * Debugger is active!
+[ 2025-11-05 10:46:53,567 ] 97 werkzeug - INFO -  * Debugger PIN: 102-903-851
+[ 2025-11-05 10:46:53,759 ] 97 werkzeug - INFO - 127.0.0.1 - - [05/Nov/2025 10:46:53] "GET / HTTP/1.1" 200 -
+[ 2025-11-05 10:46:53,930 ] 97 werkzeug - INFO - 127.0.0.1 - - [05/Nov/2025 10:46:53] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+[ 2025-11-05 10:47:19,651 ] 97 werkzeug - INFO - 127.0.0.1 - - [05/Nov/2025 10:47:19] "POST /predict HTTP/1.1" 200 -

@@ -1,0 +1,7 @@
+README.md
+setup.py
+projname.egg-info/PKG-INFO
+projname.egg-info/SOURCES.txt
+projname.egg-info/dependency_links.txt
+projname.egg-info/requires.txt
+projname.egg-info/top_level.txt
