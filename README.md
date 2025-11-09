@@ -61,8 +61,10 @@ Link : [Model Training Notebook](./notebook/model_training.ipynb)
 
 # Usage:
 
-1. conda create -p std python=3.8 -y
-2. conda activate std/
+1. python3 -m venv <directory_name>.
+2. run .\std\Scripts\activate to activate virtual environemnt
 3. pip install -r requirements.txt
-4. Execute app.py
-5. Access http://127.0.0.1:5000/
+4. run python -m src.pipeline.train_pipeline to train pipeline
+5. Execute app.py
+6. Access http://127.0.0.1:5000/
+
